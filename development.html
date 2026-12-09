@@ -10,7 +10,7 @@
 
     <style>
         .development-page {
-            max-width: 850px;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 40px 0;
         }
@@ -27,6 +27,32 @@
             font-weight: normal;
         }
 
+        .development-row {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            align-items: center;
+            gap: 32px;
+            margin: 32px 0;
+        }
+
+        .development-row.reverse {
+            grid-template-columns: 3fr 2fr;
+        }
+
+        .development-row p {
+            margin: 0;
+        }
+
+        .development-row img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 320px;
+            object-fit: contain;
+            border-radius: 6px;
+            margin: 0 auto;
+        }
+
         @media (max-width: 700px) {
             .development-page {
                 padding: 20px 0;
@@ -38,7 +64,21 @@
 
             .development-page p {
                 line-height: 1.7;
-                margin-bottom: 20px;
+            }
+
+            .development-row,
+            .development-row.reverse {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin: 28px 0;
+            }
+
+            .development-row.reverse img {
+                order: -1;
+            }
+
+            .development-row img {
+                max-width: 450px;
             }
         }
     </style>
@@ -74,22 +114,43 @@
 
             <h1>Developmental Goals</h1>
 
+            <!-- Introduction -->
             <p>
                 Coming into Cornell, I wanted to take advantage of as many opportunities as possible. While this mindset has allowed me to explore interests I might not have otherwise discovered, I am beginning to realize that growth isn't always about doing more. For the rest of my undergraduate career, I want to be more intentional about the experiences I pursue and what I take away from them.
             </p>
 
-            <p>
-                One area I want to work on is public speaking. Knowing a topic and confidently communicating that knowledge are two very different skills. I want to become more comfortable presenting my ideas to an audience and responding to questions on the spot. Rather than avoiding situations where I may feel nervous or unprepared, I hope to seek out more opportunities to present my research, lead discussions, and speak in front of unfamiliar audiences.
-            </p>
+            <!-- Public speaking -->
+            <div class="development-row">
 
-            <p>
-                As someone who hopes to work closely with patients and healthcare providers throughout my career, I need to improve my communication with people outside of engineering. This involves both explaining engineering decisions to a nontechnical audience and listening carefully to understand others' needs rather than making assumptions. I hope to develop these skills by working on interdisciplinary teams and engaging with different perspectives.
-            </p>
+                <img src="assets/microphone.jpeg"
+                     alt="A microphone positioned in front of an audience"
+                     loading="lazy">
 
+                <p>
+                    One area I want to work on is public speaking. Knowing a topic and confidently communicating that knowledge are two very different skills. I want to become more comfortable presenting my ideas to an audience and responding to questions on the spot. Rather than avoiding situations where I may feel nervous or unprepared, I hope to seek out more opportunities to present my research, lead discussions, and speak in front of unfamiliar audiences.
+                </p>
+
+            </div>
+
+            <!-- Interdisciplinary communication -->
+            <div class="development-row reverse">
+
+                <p>
+                    As someone who hopes to work closely with patients and healthcare providers throughout my career, I need to improve my communication with people outside of engineering. This involves both explaining engineering decisions to a nontechnical audience and listening carefully to understand others' needs rather than making assumptions. I hope to develop these skills by working on interdisciplinary teams and engaging with different perspectives.
+                </p>
+
+                <img src="assets/teamwork.jpeg"
+                     alt="A group of people bringing their hands together to represent teamwork"
+                     loading="lazy">
+
+            </div>
+
+            <!-- Collaboration and feedback -->
             <p>
                 I also tend to enjoy figuring things out independently, but I want to become more comfortable asking for guidance and acknowledging when I don't have the answers. Through my research and project team experiences, I want to become better at recognizing when to work through a problem independently and when seeking input from others will lead to a better outcome. In my leadership roles, I also hope to become more comfortable giving and receiving constructive feedback.
             </p>
 
+            <!-- Prioritization -->
             <p>
                 One of my biggest areas of growth is learning to prioritize. I often find myself pursuing an opportunity simply because it interests me, without fully considering the time and energy it requires. Moving forward, I want to be more intentional about investing in the commitments that matter to me. This also means becoming comfortable turning down opportunities and making time for the things I enjoy outside of engineering.
             </p>
