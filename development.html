@@ -32,7 +32,7 @@
             grid-template-columns: 2fr 3fr;
             align-items: center;
             gap: 32px;
-            margin: 32px 0;
+            margin: 36px 0;
         }
 
         .development-row.reverse {
@@ -47,12 +47,17 @@
             display: block;
             width: 100%;
             height: auto;
-            max-height: 320px;
+            max-height: 340px;
             object-fit: contain;
             border-radius: 6px;
             margin: 0 auto;
         }
 
+        .development-row:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Mobile layout */
         @media (max-width: 700px) {
             .development-page {
                 padding: 20px 0;
@@ -145,15 +150,31 @@
 
             </div>
 
-            <!-- Collaboration and feedback -->
-            <p>
-                I also tend to enjoy figuring things out independently, but I want to become more comfortable asking for guidance and acknowledging when I don't have the answers. Through my research and project team experiences, I want to become better at recognizing when to work through a problem independently and when seeking input from others will lead to a better outcome. In my leadership roles, I also hope to become more comfortable giving and receiving constructive feedback.
-            </p>
+            <!-- Asking for guidance and feedback -->
+            <div class="development-row">
+
+                <img src="assets/questions.jpeg"
+                     alt="Representing the importance of asking questions and seeking guidance"
+                     loading="lazy">
+
+                <p>
+                    I also tend to enjoy figuring things out independently, but I want to become more comfortable asking for guidance and acknowledging when I don't have the answers. Through my research and project team experiences, I want to become better at recognizing when to work through a problem independently and when seeking input from others will lead to a better outcome. In my leadership roles, I also hope to become more comfortable giving and receiving constructive feedback.
+                </p>
+
+            </div>
 
             <!-- Prioritization -->
-            <p>
-                One of my biggest areas of growth is learning to prioritize. I often find myself pursuing an opportunity simply because it interests me, without fully considering the time and energy it requires. Moving forward, I want to be more intentional about investing in the commitments that matter to me. This also means becoming comfortable turning down opportunities and making time for the things I enjoy outside of engineering.
-            </p>
+            <div class="development-row reverse">
+
+                <p>
+                    One of my biggest areas of growth is learning to prioritize. I often find myself pursuing an opportunity simply because it interests me, without fully considering the time and energy it requires. Moving forward, I want to be more intentional about investing in the commitments that matter to me. This also means becoming comfortable turning down opportunities and making time for the things I enjoy outside of engineering.
+                </p>
+
+                <img src="assets/prioritization.jpeg"
+                     alt="Representing prioritization and intentional time management"
+                     loading="lazy">
+
+            </div>
 
         </article>
 
