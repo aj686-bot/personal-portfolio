@@ -23,8 +23,8 @@
         .strengths-page p {
             text-align: left;
             line-height: 1.8;
-            margin: 0 0 24px;
             font-weight: normal;
+            margin: 0;
         }
 
         .strength-row {
@@ -32,15 +32,11 @@
             grid-template-columns: 2fr 3fr;
             align-items: center;
             gap: 32px;
-            margin-bottom: 32px;
+            margin-bottom: 36px;
         }
 
         .strength-row.reverse {
             grid-template-columns: 3fr 2fr;
-        }
-
-        .strength-row p {
-            margin: 0;
         }
 
         .strength-row img {
@@ -53,6 +49,11 @@
             margin: 0 auto;
         }
 
+        .strength-row:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Mobile layout */
         @media (max-width: 700px) {
             .strengths-page {
                 padding: 20px 0;
@@ -70,7 +71,7 @@
             .strength-row.reverse {
                 grid-template-columns: 1fr;
                 gap: 20px;
-                margin-bottom: 28px;
+                margin-bottom: 32px;
             }
 
             .strength-row.reverse img {
@@ -141,9 +142,17 @@
             </div>
 
             <!-- Persistence -->
-            <p>
-                Another strength of mine is persistence. I recognize that the effort I put into something may not always produce immediate results, but that does not mean the effort is wasted. This is particularly relevant to my research, where experiments don't always go as expected, and progress can take weeks or even months. Rather than becoming discouraged by an unsuccessful outcome, I try to understand what went wrong and what I can do differently. This is one reason I enjoy research and long-term projects, where I can revisit problems, refine my approach, and gradually build on my previous work.
-            </p>
+            <div class="strength-row">
+
+                <img src="assets/persistence.jpeg"
+                     alt="A hiker climbing a rocky slope, representing persistence through challenges"
+                     loading="lazy">
+
+                <p>
+                    Another strength of mine is persistence. I recognize that the effort I put into something may not always produce immediate results, but that does not mean the effort is wasted. This is particularly relevant to my research, where experiments don't always go as expected, and progress can take weeks or even months. Rather than becoming discouraged by an unsuccessful outcome, I try to understand what went wrong and what I can do differently. This is one reason I enjoy research and long-term projects, where I can revisit problems, refine my approach, and gradually build on my previous work.
+                </p>
+
+            </div>
 
         </article>
 
